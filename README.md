@@ -1,3 +1,4 @@
+<!-- DRAFT ONLY — not pushed. Review before use. -->
 
 # Waleed Sadiq Shamhan | وليد صادق شمهان
 
@@ -7,7 +8,7 @@
 **طالب تقنية معلومات (المستوى الثالث) — كلية المنار الجامعية، حجة، اليمن**
 **مطوّر برمجيات مستقل منذ فبراير 2026 · صانع محتوى تقني عربي**
 
-🌐 **Website / الموقع:** https://waleedshamhan.vercel.app
+🌐 **Website / الموقع:** https://waleedshamhan.dpdns.org
 📧 **Email:** waleed.shamhan2050@gmail.com
 💬 **WhatsApp:** https://wa.me/message/K3R743NCPYDYF1
 📸 **Instagram:** [@walid_itsc](https://www.instagram.com/walid_itsc)
@@ -35,8 +36,8 @@ I build practical software and automation tools, and I create Arabic tech conten
 | **algo-lab** | Algorithms practice and experiments. تدريبات وتجارب في الخوارزميات. | — | [Repository](https://github.com/waleedshamhan2050-sys/algo-lab) |
 | **it-equipment-management-cpp** | IT equipment management system in C++. نظام إدارة معدات تقنية المعلومات بلغة C++. | — | [Repository](https://github.com/waleedshamhan2050-sys/it-equipment-management-cpp) |
 
-> 19 public repositories on GitHub: https://github.com/waleedshamhan2050-sys
-> 19 مستودعًا عامًا على GitHub.
+> 18 public repositories on GitHub: https://github.com/waleedshamhan2050-sys
+> 18 مستودعًا عامًا على GitHub.
 
 ---
 
@@ -77,7 +78,7 @@ I build practical software and automation tools, and I create Arabic tech conten
 
 ## Contact | تواصل معي
 
-- 🌐 Website / الموقع: https://waleedshamhan.vercel.app
+- 🌐 Website / الموقع: https://waleedshamhan.dpdns.org
 - 📧 Email / البريد: waleed.shamhan2050@gmail.com
 - 💬 WhatsApp / واتساب: https://wa.me/message/K3R743NCPYDYF1
 - 📸 Instagram: https://www.instagram.com/walid_itsc
