@@ -1,12 +1,10 @@
-<!-- DRAFT ONLY — not pushed. Review before use. -->
-
 # Waleed Sadiq Shamhan | وليد صادق شمهان
 
 **IT Student (Level 3) — Al-Manar University College, Hajjah, Yemen**
-**Freelance Software Developer since February 2026 · Arabic Tech Content Creator**
+**IT Student and AI Tools Developer · Freelance Software Developer since February 2026**
 
 **طالب تقنية معلومات (المستوى الثالث) — كلية المنار الجامعية، حجة، اليمن**
-**مطوّر برمجيات مستقل منذ فبراير 2026 · صانع محتوى تقني عربي**
+**طالب تقنية معلومات ومطوّر أدوات ذكاء اصطناعي · مطوّر برمجيات مستقل منذ فبراير 2026**
 
 🌐 **Website / الموقع:** https://waleedshamhan.dpdns.org
 📧 **Email:** waleed.shamhan2050@gmail.com
@@ -18,9 +16,9 @@
 
 ## About Me | نبذة عني
 
-I build practical software and automation tools, and I create Arabic tech content that makes programming concepts clear and usable. My work spans web and mobile development, AI-assisted tools, and workflow automation with n8n.
+I build practical software, automation and applied-AI tools, and I explain programming concepts clearly in Arabic. My work spans web and mobile development, AI-assisted tools, and workflow automation with n8n.
 
-أبني برمجيات وأدوات أتمتة عملية، وأصنع محتوى تقنيًا عربيًا يشرح مفاهيم البرمجة بوضوح وبأسلوب قابل للتطبيق. تشمل أعمالي تطوير الويب والجوال، وأدوات مدعومة بالذكاء الاصطناعي، وأتمتة سير العمل باستخدام n8n.
+أبني برمجيات وأدوات أتمتة عملية، وأشرح مفاهيم البرمجة بالعربية بوضوح وبأسلوب قابل للتطبيق. تشمل أعمالي تطوير الويب والجوال، وأدوات مدعومة بالذكاء الاصطناعي، وأتمتة سير العمل باستخدام n8n.
 
 ---
 
@@ -84,5 +82,5 @@ I build practical software and automation tools, and I create Arabic tech conten
 - 📸 Instagram: https://www.instagram.com/walid_itsc
 - 𝕏 X: https://x.com/Waleed_Shamhan
 
-*Open to freelance software, automation, and Arabic tech-content collaboration.*
-*متاح للعمل الحر في البرمجيات والأتمتة والتعاون في المحتوى التقني العربي.*
+*Open to freelance software, automation, and AI-tools collaboration.*
+*متاح للعمل الحر في البرمجيات والأتمتة وأدوات الذكاء الاصطناعي.*
