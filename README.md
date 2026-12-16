@@ -64,6 +64,7 @@ I build practical software, automation and applied-AI tools, and I explain progr
 
 أكثر من 26 شهادة وشارة، منها:
 
+- SHIRAA 2026 Arab AI Hackathon — Certificate of Completion (SHR-2026-HK-0142), project Shifa AI with team Bouslat Al-Dhaka — [verify](https://forms.edumc.nl/verify/SHR-2026-HK-0142)
 - Claude 101 — completion badge
 - Kaggle — data science and machine learning series
 - Maaref — SQL
