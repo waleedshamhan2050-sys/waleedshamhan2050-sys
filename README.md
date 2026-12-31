@@ -73,6 +73,10 @@ I build practical software, automation and applied-AI tools, and I explain progr
 - MEAL Essentials
 - FAO e-learning certificates
 
+| Certificate | Issuer | Date | Link |
+|---|---|---|---|
+| Geospatial Analysis | Kaggle | 2026-12-31 | [Certificate](https://www.kaggle.com/learn/certification/waleedsadiqshamhan/geospatial-analysis) |
+
 ---
 
 ## Contact | تواصل معي
