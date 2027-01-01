@@ -4,9 +4,9 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=2DD4BF&center=true&vCenter=true&width=720&lines=IT+Student+%26+AI+Tools+Developer;Building+automation+for+real+problems;Arabic+tech%2C+built+to+be+used)](https://github.com/waleedshamhan2050-sys)
 
-![Profile views](https://komarev.com/ghpvc/?username=waleedshamhan2050-sys&style=flat-square&color=0B1426&label=Profile+views)
-[![Followers](https://img.shields.io/github/followers/waleedshamhan2050-sys?style=flat-square&color=0E7490&label=Followers)](https://github.com/waleedshamhan2050-sys?tab=followers)
-[![Website](https://img.shields.io/badge/Website-waleedshamhan.dpdns.org-D4AF37?style=flat-square)](https://waleedshamhan.dpdns.org)
+![Profile views](https://komarev.com/ghpvc/?username=waleedshamhan2050-sys&style=flat-square&color=0F172A&label=Profile+views)
+[![Followers](https://img.shields.io/github/followers/waleedshamhan2050-sys?style=flat-square&color=2563EB&label=Followers)](https://github.com/waleedshamhan2050-sys?tab=followers)
+[![Website](https://img.shields.io/badge/Website-waleedshamhan.dpdns.org-2563EB?style=flat-square)](https://waleedshamhan.dpdns.org)
 
 **IT Student (Level 3) — Al-Manar University College, Hajjah, Yemen**
 **طالب تقنية معلومات ومطوّر أدوات ذكاء اصطناعي**
@@ -118,6 +118,6 @@ I build practical software, automation and applied-AI tools, and I explain progr
 
 <div align="center">
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:0B1426,55:0E7490,100:D4AF37&height=140&section=footer&text=Waleed%20shamhan%20IT&fontSize=28&fontColor=ffffff)
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,55:1E3A8A,100:4F46E5&height=140&section=footer&text=Waleed%20shamhan%20IT&fontSize=28&fontColor=ffffff)
 
 </div>
