@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="520" viewBox="0 0 1600 520" role="img" aria-label="Waleed Sadiq Shamhan">
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="520" viewBox="0 0 1600 520" role="img" aria-label="Waleed Shamhan">
 <defs>
 <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
 <stop offset="0" stop-color="#0F172A"/><stop offset="0.55" stop-color="#111827"/><stop offset="1" stop-color="#172554"/>
@@ -154,7 +154,7 @@
 
 <rect x="90" y="70" width="1420" height="380" rx="28" fill="#020617" opacity="0.42" stroke="#334155" stroke-width="1.5"/>
 <circle cx="140" cy="112" r="9" fill="#F87171"/><circle cx="172" cy="112" r="9" fill="#FBBF24"/><circle cx="204" cy="112" r="9" fill="#34D399"/>
-<text x="800" y="225" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="76" font-weight="700" fill="#F8FAFC">Waleed Sadiq Shamhan</text>
+<text x="800" y="225" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="76" font-weight="700" fill="#F8FAFC">Waleed Shamhan</text>
 <text x="800" y="292" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="38" fill="#7DD3FC">IT Student | AI Tools Developer</text>
 <text x="800" y="352" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="34" fill="#C7D2FE">طالب تقنية معلومات ومطوّر أدوات ذكاء اصطناعي</text>
 <rect x="560" y="386" width="480" height="6" rx="3" fill="url(#accent)"/>

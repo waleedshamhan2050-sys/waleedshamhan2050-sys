@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Waleed Sadiq Shamhan — IT Student and AI Tools Developer" width="100%" />
+<img src="assets/banner.svg" alt="Waleed Shamhan — IT Student and AI Tools Developer" width="100%" />
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=2DD4BF&center=true&vCenter=true&width=720&lines=IT+Student+%26+AI+Tools+Developer;Building+automation+for+real+problems;Arabic+tech%2C+built+to+be+used)](https://github.com/waleedshamhan2050-sys)
 
