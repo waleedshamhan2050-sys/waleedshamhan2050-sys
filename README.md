@@ -177,6 +177,7 @@ I build practical software, automation and applied-AI tools, and I explain progr
 | Claude 101 — completion badge | Anthropic | 2026 |
 | [Machine Learning Explainability](https://www.kaggle.com/learn/certification/waleedsadiqshamhan/machine-learning-explainability) | Kaggle | 15 Dec 2026 |
 | [Geospatial Analysis](https://www.kaggle.com/learn/certification/waleedsadiqshamhan/geospatial-analysis) | Kaggle | 31 Dec 2026 |
+| [Intro to Programming](https://www.kaggle.com/learn/certification/waleedsadiqshamhan/intro-to-programming) | Kaggle | 1 Jan 2027 |
 | DisasterReady — Project Management Essentials | DisasterReady | 2026 |
 | MEAL Essentials | — | 2026 |
 | FAO e-learning certificates | FAO | 2026 |
